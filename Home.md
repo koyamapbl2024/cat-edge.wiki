@@ -1,4 +1,4 @@
-Welcome to the cat-edge wiki!# 小山PBL2024のWikiです。
+# 小山PBL2024のWikiです。
 
 ## プロジェクトはこちら
 [バックログ](https://github.com/orgs/koyamapbl2024/projects/1)
