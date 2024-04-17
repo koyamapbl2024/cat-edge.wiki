@@ -1,13 +1,16 @@
 # 小山PBL2024のWikiです。
 
-## プロジェクトはこちら
+## プロジェクト
 [バックログ](https://github.com/orgs/koyamapbl2024/projects/1)
 
-## 議事録はこちら
+## 議事録
 [議事録](https://docs.google.com/document/d/1waQjeQ62qL1aUUEAI1c5YWjY_Hh_RlfB180rzZQoYjg/edit#heading=h.cp0ung1o0u0f)
 
-## ブレストはこちら
+## ブレスト
 [miro](https://miro.com/app/board/uXjVKcfDOLU=/#tpicker-content)
+
+## 共有ドライブ
+[Google Drive](https://drive.google.com/drive/u/1/folders/0AFRlrVvCIyCdUk9PVA)
 
 ## ストーリーポイント（Estimate）
 
