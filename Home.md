@@ -3,6 +3,9 @@
 ## プロジェクトはこちら
 [バックログ](https://github.com/orgs/koyamapbl2024/projects/1)
 
+## 議事録はこちら
+[議事録](https://docs.google.com/document/d/1waQjeQ62qL1aUUEAI1c5YWjY_Hh_RlfB180rzZQoYjg/edit#heading=h.cp0ung1o0u0f)
+
 ## ストーリーポイント（Estimate）
 
 * 課題の大きさを表し下記の値を設定します。
