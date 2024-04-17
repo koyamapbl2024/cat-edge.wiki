@@ -12,6 +12,9 @@
 ## 共有ドライブ
 [Google Drive](https://drive.google.com/drive/u/1/folders/0AFRlrVvCIyCdUk9PVA)
 
+## gather
+[gather](https://app.gather.town/app/9ZfIVxL4VtNNPxY4/2024_koyama_pbl)
+
 ## ストーリーポイント（Estimate）
 
 * 課題の大きさを表し下記の値を設定します。
